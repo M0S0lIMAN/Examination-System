@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ExamTakerSystem\\Student.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ExamTakerSystem\\Exam.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Question.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.h||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AdminSystem\\Admin.h||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.h||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ExamTakerSystem\\Exam.h||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.h||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:ExamTakerSystem\\Student.h||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.h||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\Question.h||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\User.h||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Models\\User.h||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:AdminSystem\\Admin.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\main.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:main.cpp||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Question.h",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.h",
+              "RelativeDocumentMoniker": "Models\\Question.h",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.h",
+              "RelativeToolTip": "Models\\Question.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-06T19:51:49.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "User.h",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\User.h",
+              "RelativeDocumentMoniker": "Models\\User.h",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\User.h",
+              "RelativeToolTip": "Models\\User.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-06T19:48:46.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.h",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.h",
+              "RelativeDocumentMoniker": "ExamTakerSystem\\Student.h",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.h",
+              "RelativeToolTip": "ExamTakerSystem\\Student.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-06T19:47:09.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Exam.h",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.h",
+              "RelativeDocumentMoniker": "ExamTakerSystem\\Exam.h",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.h",
+              "RelativeToolTip": "ExamTakerSystem\\Exam.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-06T19:47:09.135Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Admin.h",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.h",
+              "RelativeDocumentMoniker": "AdminSystem\\Admin.h",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.h",
+              "RelativeToolTip": "AdminSystem\\Admin.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-02-06T19:47:07.951Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Question.cpp",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.cpp",
+              "RelativeDocumentMoniker": "Models\\Question.cpp",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.cpp",
+              "RelativeToolTip": "Models\\Question.cpp",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAE4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-06T18:45:59.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Exam.cpp",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.cpp",
+              "RelativeDocumentMoniker": "ExamTakerSystem\\Exam.cpp",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.cpp",
+              "RelativeToolTip": "ExamTakerSystem\\Exam.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-06T18:45:54.926Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Student.cpp",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.cpp",
+              "RelativeDocumentMoniker": "ExamTakerSystem\\Student.cpp",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.cpp",
+              "RelativeToolTip": "ExamTakerSystem\\Student.cpp",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADoAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-06T18:45:53.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Admin.cpp",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.cpp",
+              "RelativeDocumentMoniker": "AdminSystem\\Admin.cpp",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.cpp",
+              "RelativeToolTip": "AdminSystem\\Admin.cpp",
+              "ViewState": "AgIAAPYAAAAAAAAAAAAAAAwBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-06T18:45:25.352Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\main.cpp",
+              "RelativeDocumentMoniker": "main.cpp",
+              "ToolTip": "C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C\u002B\u002B OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\main.cpp",
+              "RelativeToolTip": "main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-06T18:45:21.099Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

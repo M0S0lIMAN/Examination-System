@@ -1,0 +1,5 @@
+C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/CMakeFiles/ExaminationSystem.dir
+C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/CMakeFiles/edit_cache.dir
+C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/CMakeFiles/ExaminationSystem_autogen_timestamp_deps.dir
+C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/CMakeFiles/ExaminationSystem_autogen.dir

@@ -1,0 +1,25 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "cppdbg",
+      "request": "launch",
+      "args": [],
+      "stopAtEntry": false,
+      "externalConsole": true,
+      "cwd": "c:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem",
+      "program": "c:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/Debug/outDebug",
+      "MIMode": "gdb",
+      "miDebuggerPath": "gdb",
+      "setupCommands": [
+        {
+          "description": "Enable pretty-printing for gdb",
+          "text": "-enable-pretty-printing",
+          "ignoreFailures": true
+        }
+      ],
+      "visualizerFile": "c:\\Users\\Mahmoud Soliman\\AppData\\Roaming\\Code\\User\\workspaceStorage\\279ac3d231a4b4e17d574cc0b39b7e83\\tonka3000.qtvsctools\\qt.natvis.xml"
+    }
+  ]
+}

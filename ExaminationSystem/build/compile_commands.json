@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExaminationSystem.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ExaminationSystem.dir\\ExaminationSystem_autogen\\mocs_compilation.cpp.obj -c \"C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C++ OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\build\\ExaminationSystem_autogen\\mocs_compilation.cpp\"",
+  "file": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build/ExaminationSystem_autogen/mocs_compilation.cpp",
+  "output": "CMakeFiles/ExaminationSystem.dir/ExaminationSystem_autogen/mocs_compilation.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExaminationSystem.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ExaminationSystem.dir\\main.cpp.obj -c \"C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C++ OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\main.cpp\"",
+  "file": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/main.cpp",
+  "output": "CMakeFiles/ExaminationSystem.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExaminationSystem.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ExaminationSystem.dir\\AdminSystem\\Admin.cpp.obj -c \"C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C++ OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\AdminSystem\\Admin.cpp\"",
+  "file": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/AdminSystem/Admin.cpp",
+  "output": "CMakeFiles/ExaminationSystem.dir/AdminSystem/Admin.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExaminationSystem.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ExaminationSystem.dir\\ExamTakerSystem\\Student.cpp.obj -c \"C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C++ OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Student.cpp\"",
+  "file": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/ExamTakerSystem/Student.cpp",
+  "output": "CMakeFiles/ExaminationSystem.dir/ExamTakerSystem/Student.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExaminationSystem.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ExaminationSystem.dir\\ExamTakerSystem\\Exam.cpp.obj -c \"C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C++ OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\ExamTakerSystem\\Exam.cpp\"",
+  "file": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/ExamTakerSystem/Exam.cpp",
+  "output": "CMakeFiles/ExaminationSystem.dir/ExamTakerSystem/Exam.cpp.obj"
+},
+{
+  "directory": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+  "command": "C:\\Qt\\Tools\\mingw1310_64\\bin\\g++.exe -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64 @CMakeFiles/ExaminationSystem.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\ExaminationSystem.dir\\Models\\Question.cpp.obj -c \"C:\\Users\\Mahmoud Soliman\\Desktop\\ITI labs\\C++ OOP\\finaaaaal\\ExaminationSystem\\ExaminationSystem\\Models\\Question.cpp\"",
+  "file": "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/Models/Question.cpp",
+  "output": "CMakeFiles/ExaminationSystem.dir/Models/Question.cpp.obj"
+}
+]

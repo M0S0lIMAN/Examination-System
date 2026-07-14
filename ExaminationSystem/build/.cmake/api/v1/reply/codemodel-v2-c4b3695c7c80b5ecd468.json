@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ExaminationSystem",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ExaminationSystem::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ExaminationSystem-Debug-2da03d0a6bd5f8668e45.json",
+					"name" : "ExaminationSystem",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ExaminationSystem_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ExaminationSystem_autogen-Debug-0eeb783b43fd441c9d15.json",
+					"name" : "ExaminationSystem_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ExaminationSystem_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ExaminationSystem_autogen_timestamp_deps-Debug-0cac7ae9f8626b524f5e.json",
+					"name" : "ExaminationSystem_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem/build",
+		"source" : "C:/Users/Mahmoud Soliman/Desktop/ITI labs/C++ OOP/finaaaaal/ExaminationSystem/ExaminationSystem"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}
